@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#020617">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>My Timetable - Akshat Bist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="student-info">
+                    <h1 class="student-name">Akshat Bist</h1>
+                    <p class="student-details">ERP: 1000025388 | Bachelor of Technology in Information Technology</p>
+                    <p class="semester-info">Semester: 2026 - 27 [ODD] | Specialisation: Minor Program | Credits: 23</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Current Class Section -->
+    <section class="current-class-section">
+        <div class="container">
+            <div class="current-class-grid full-width">
+                <!-- Dashboard Column -->
+                <div class="dashboard-column">
+                    <div class="current-class-card" id="currentClassCard">
+                        <div class="status-badge" id="statusBadge">
+                            <span class="pulse"></span>
+                            <span id="statusText">No Class</span>
+                        </div>
+                        <div class="class-info" id="currentClassInfo">
+                            <h2 class="class-title" id="currentClassName">No ongoing class</h2>
+                            <div class="class-details">
+                                <span class="class-time" id="currentClassTime">
+                                    -
+                                </span>
+                                <span class="class-location" id="currentClassLocation">
+                                    -
+                                </span>
+                                <span class="class-instructor" id="currentClassInstructor">
+                                    -
+                                </span>
+                            </div>
+                        </div>
+                        <div class="timer-section" id="timerSection">
+                            <div class="timer-label">Time Remaining</div>
+                            <div class="timer" id="timer">--:--:--</div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="progressFill"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Next Class Preview -->
+                    <div class="next-class-preview" id="nextClassPreview">
+                        <div class="next-label">Up Next</div>
+                        <div class="next-class-info">
+                            <span class="next-class-name" id="nextClassName">-</span>
+                            <span class="next-class-time" id="nextClassTime">-</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Weekly Timetable -->
+    <section class="timetable-section">
+        <div class="container">
+            <h2 class="section-title">Weekly Schedule</h2>
+            <div class="day-selector" id="daySelector">
+                <button class="day-btn" data-day="monday">Mon</button>
+                <button class="day-btn" data-day="tuesday">Tue</button>
+                <button class="day-btn" data-day="wednesday">Wed</button>
+                <button class="day-btn" data-day="thursday">Thu</button>
+                <button class="day-btn" data-day="friday">Fri</button>
+                <button class="day-btn" data-day="all">All</button>
+            </div>
+            <div class="timetable-grid" id="timetableGrid">
+                <!-- Timetable will be generated here -->
+            </div>
+        </div>
+    </section>
+
+    <footer class="app-footer">
+        <a href="https://blazecodeprakhar.netlify.app/" target="_blank" rel="noopener noreferrer" class="footer-link">
+            <img src="favicon.svg" alt="Logo" class="footer-logo">
+            <span>blazecodeprakhar</span>
+        </a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
